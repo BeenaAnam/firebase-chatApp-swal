@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Firebase Auth - Sign Up</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body class="fade-in">
+    <!-- toggle -->
+    <div class="index-header-buttons">
+      <button id="theme-toggle" class="theme-btn">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+
+    <div class="auth-wrapper">
+      <div class="auth-container modern-card">
+        <div class="auth-header">
+          <div class="logo-container">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h2>Create Account</h2>
+          <p>Join our community today</p>
+        </div>
+
+        <div class="auth-content">
+          <div class="input-group">
+            <i class="fas fa-envelope input-icon"></i>
+            <input
+              type="email"
+              id="signup-email"
+              placeholder="Email address"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <i class="fas fa-lock input-icon"></i>
+            <input
+              type="password"
+              id="signup-password"
+              placeholder="Password"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <i class="fas fa-lock input-icon"></i>
+            <input
+              type="password"
+              id="confirm-password"
+              placeholder="Confirm password"
+              required
+            />
+          </div>
+
+          <button id="signup-btn" class="primary-btn">
+            <span>Create Account</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+
+          <div class="divider">
+            <span>or continue with</span>
+          </div>
+
+          <button id="google-btn" class="google-btn">
+            <i class="fab fa-google"></i>
+            <span>Continue with Google</span>
+          </button>
+
+          <p class="auth-switch">
+            Already have an account?
+            <a href="signin.html" class="link-primary">Sign In</a>
+          </p>
+        </div>
+      </div>
+      <div class="features-panel">
+        <h3>Why Join Us?</h3>
+        <div class="feature-item">
+          <i class="fas fa-bolt"></i>
+          <div>
+            <h4>Real-time Chat</h4>
+            <p>Instant messaging with live updates</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-shield-alt"></i>
+          <div>
+            <h4>Secure & Private</h4>
+            <p>Your data is protected with Firebase</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i class="fas fa-users"></i>
+          <div>
+            <h4>Community</h4>
+            <p>Connect with people worldwide</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
